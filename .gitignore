@@ -1,0 +1,30 @@
+# Secrets and runtime state — never commit these
+.env
+token.jwt
+token_count.log
+*.jwt
+claude.session
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling / IDE
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db
